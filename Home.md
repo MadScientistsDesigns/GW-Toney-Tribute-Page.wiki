@@ -94,7 +94,102 @@ Elizabeth Hildreth
                 target="_blank" id="tribute-link">Ancestry.com</a>
             </h3>
     </main>
+<style>
+/* freeCodeCamp Tribute Page Project for Responsive Web Design
+Elizabeth Hildreth
+4/25/2019  */
 
+
+body {
+    width: 95%;
+    position: relative;
+    color: darkslategray;
+}
+.bodyBorder {
+    border-color: white;
+    border-width: 10px;
+    border-style: solid;   
+}
+#main {
+    background: rgb(238, 237, 237);
+    border-color: white;
+    border-width: 1px;
+    border-style: solid; 
+    border-radius: 2%;
+}
+
+/* User Story #8: The img element should responsively 
+resize, relative to the width of its parent element,  
+without exceeding its original size. NOTE: CSS */
+/* User Story #9: The img element should be centered 
+within its parent element. NOTE: CSS */
+img {
+    max-width: 95%;
+    justify-self: center;
+}
+
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 95%;
+    padding-top: 5px;
+}
+#img-caption {
+    text-align: center;
+    font-size: 18px;
+    padding-bottom: 5px;
+}
+#img-div {
+    background: white;
+    margin: 7px 7px 2px 7px;
+}
+#title {
+    text-align: center;
+}
+#subtitle {
+    text-align: center;
+    font-size: 18px;
+}
+h2 {
+    text-align: center;
+}
+#tribute-info {
+    margin: 0% 25% 0% 25%;
+}
+li {
+    font-size: 19px;
+}
+blockquote {
+    text-align: center;
+    font-size: 1.5em;
+}
+h3 {
+    text-align: center;
+    font-size: 1.4em;
+}
+
+@media (max-width: 355px){
+    body {
+        width: 87%;
+    }
+    #subtitle {
+        font-size: 15px;
+    }
+    #image-caption {
+        font-size: 15px;
+    }
+    #tribute-info {
+        margin: 0% 15% 10% 15%;
+    }
+    li {
+        font-size: 15px;
+    }
+    h2 {
+        text-align: center;
+    }
+}
+</style
     <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
 </body>
 
